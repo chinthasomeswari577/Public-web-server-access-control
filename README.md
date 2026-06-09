@@ -24,6 +24,18 @@ Internet → Security Group → Public EC2 (Apache)
 - Key Pair
 
 ## 📌 Implementation
+- Created a custom VPC.
+- Created public and private subnets.
+- Attached an Internet Gateway to the VPC.
+- Configured a public route table and associated it with the public subnet.
+- Launched an Amazon Linux 2 EC2 instance with a public IP.
+- Configured Security Group and Network ACL rules.
+- Connected to the EC2 instance using PuTTY/SSH.
+- Updated the instance packages.
+- Installed Apache HTTP Server.
+- Started and enabled the Apache service.
+- Verified web server accessibility through a browser and curl commands.
+
 ## Step 1: VPC + EC2 Setup
 - Create VPC with public + private subnets
 - Attach Internet Gateway
@@ -110,3 +122,7 @@ output:
 - curl  http://<public-ip>
 
 ![10-curl-response.png](images/10-curl-output.png)
+
+---
+## Result
+Successfully deployed an Apache Web Server on an EC2 instance hosted in a public subnet and made it accessible from the internet while enforcing security controls through Security Groups and Network ACLs.
