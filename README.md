@@ -4,7 +4,6 @@
 - Launch EC2 in Public Subnet
 - Install Apache Web Server
 - Allow HTTP (80) for public access
-- Block SSH (22) from unwanted IPs
 
 ---
 
@@ -14,7 +13,7 @@ Internet → Security Group → Public EC2 (Apache)
 ![01-architecture-diagram](images/Project1-architectue.png)
 
 ---
-## Prequisites
+## ✅Prequisites
 - AWS Account
 - VPC + Subnets
 - EC2 Instance
