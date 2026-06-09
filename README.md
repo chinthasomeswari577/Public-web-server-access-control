@@ -9,7 +9,19 @@
 ---
 
 ## 🔹 Architecture
-Internet → Security Group → Public EC2 (Apache)
+Internet
+   ↓
+Internet Gateway (IGW)
+   ↓
+Public Route Table
+   ↓
+Public Subnet
+   ↓
+Network ACL (NACL)
+   ↓
+Security Group (SG)
+   ↓
+EC2 Instance (Apache Web Server)
 
 ![01-architecture-diagram](images/Project1-architectue.png)
 
