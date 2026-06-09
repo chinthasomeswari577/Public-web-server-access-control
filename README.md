@@ -4,6 +4,7 @@
 - Launch EC2 in Public Subnet
 - Install Apache Web Server
 - Allow HTTP (80) for public access
+- Allow SSH (22) for instance access from local machine using putty or terminal by using public key
 
 ---
 
